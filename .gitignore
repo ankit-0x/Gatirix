@@ -40,3 +40,12 @@ desktop.ini
 .cache/
 *.tsbuildinfo
 tmp/
+
+# AI-assist exports / temp dumps
+project_code_dump.txt
+
+# Vercel local project metadata
+.vercel/
+
+# Vite temporary files
+vite.config.*.timestamp-*
